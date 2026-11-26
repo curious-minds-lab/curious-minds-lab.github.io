@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Curious Minds Lab — Exploring language &amp; cognition</title>
+<meta name="description" content="Curious Minds Lab at CityUHK studies how language, experience and culture shape the way we think, feel and understand the world.">
+
+<link rel="preload" href="assets/fonts/nr-roman.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css?v=116">
+
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/images/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="assets/images/favicon-512.png" sizes="512x512" type="image/png">
+<link rel="apple-touch-icon" href="assets/images/favicon-180.png">
+
+<!-- Sharing card. og:url and og:image must be absolute — most scrapers ignore
+     relative paths. Change all three together if the lab moves to its own domain. -->
+<link rel="canonical" href="https://curious-minds-lab.github.io/">
+<meta property="og:url" content="https://curious-minds-lab.github.io/">
+<meta property="og:image" content="https://curious-minds-lab.github.io/assets/images/og-card.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Curious Minds Lab">
+<meta property="og:title" content="Curious Minds Lab — Exploring language &amp; cognition">
+<meta property="og:description" content="We study how language and experience shape meaning, thought and emotion across people, languages and cultures.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Curious Minds Lab — a cat at a window, looking at the stars">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- Tells a search engine what this page is about as a thing, not just as text:
+     the lab's name, where it sits inside CityUHK, and who runs it. Every value
+     here is also visible on the page — do not let the two drift apart. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ResearchOrganization",
+  "@id": "https://curious-minds-lab.github.io/#lab",
+  "name": "Curious Minds Lab",
+  "url": "https://curious-minds-lab.github.io/",
+  "logo": "https://curious-minds-lab.github.io/assets/images/logo.svg",
+  "image": "https://curious-minds-lab.github.io/assets/images/og-card.png",
+  "email": "adel.chaouchorozco@cityu.edu.hk",
+  "description": "Curious Minds Lab at CityUHK studies how language, experience and culture shape the way we think, feel and understand the world, combining behavioural experiments with computational approaches.",
+  "knowsAbout": ["Psycholinguistics", "Bilingualism", "Lexical-semantic processing", "Semantic networks", "Language and emotion", "Language and cognition"],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "LI-5456, Department of Linguistics and Translation, City University of Hong Kong",
+    "addressLocality": "Kowloon Tong",
+    "addressRegion": "Hong Kong"
+  },
+  "parentOrganization": {
+    "@type": "Organization",
+    "name": "Department of Linguistics and Translation",
+    "url": "https://lt.cityu.edu.hk/",
+    "parentOrganization": {
+      "@type": "CollegeOrUniversity",
+      "name": "City University of Hong Kong",
+      "url": "https://www.cityu.edu.hk/"
+    }
+  },
+  "member": {
+    "@type": "Person",
+    "name": "Adel Chaouch-Orozco",
+    "jobTitle": "Principal Investigator",
+    "email": "adel.chaouchorozco@cityu.edu.hk",
+    "url": "https://lt.cityu.edu.hk/en/people/academic-staff/chaouch-orozco-adel",
+    "identifier": "https://orcid.org/0000-0003-0102-1754",
+    "sameAs": [
+      "https://orcid.org/0000-0003-0102-1754",
+      "https://scholar.google.com/citations?user=76VtD-kAAAAJ",
+      "https://www.researchgate.net/profile/Adel-Chaouch-Orozco",
+      "https://www.linkedin.com/in/adel-chaouch-orozco-a3b42b47/"
+    ]
+  }
+}
+</script>
+</head>
+
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="page" id="top">
+
+  <!-- ==================================================================
+       Masthead
+       ================================================================== -->
+  <div class="topbar">
+    <header class="masthead">
+      <a class="masthead__brand" href="#top">
+        <img class="masthead__mark" src="assets/images/mark.svg" width="1000" height="1684"
+             alt="" decoding="async">
+        <span class="masthead__wordmark" data-t="Curious Minds Lab">Curious Minds Lab</span>
+      </a>
+    </header>
+
+    <nav class="masthead__nav" aria-label="Sections">
+      <a href="#research" data-t="What we study">What we study</a>
+      <a href="#people" data-t="People">People</a>
+      <a href="#publications" data-t="Publications">Publications</a>
+      <a href="#news" data-t="News">News</a>
+      <a href="#join" data-t="Join">Join</a>
+      <a href="#participate" data-t="Participate">Participate</a>
+      <a href="#contact" data-t="Contact">Contact</a>
+    </nav>
+  </div>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ==================================================================
+         COVER — the one full-bleed element on the page. The fact strip that
+         used to sit here was cut in review; the spine starts below.
+         ================================================================== -->
+
+    <div class="hero">
+
+      <!-- Top band: headline with the lead directly under it on the left, the full
+         lockup on the right (stacked below 650px: headline, logo, lead). It is
+         the only image above the fold, so it carries fetchpriority and is never
+         lazy-loaded. It is vector, so one file serves every size and density. -->
+      <div class="hero__top">
+        <div class="hero__headline">
+          <h1 class="hero__title">We are curious about how minds work.</h1>
+        </div>
+
+        <img class="hero__logo" src="assets/images/logo.svg" width="1000" height="943"
+             alt="Curious Minds Lab — Exploring Language &amp; Cognition. A cat at a window, looking at the stars."
+             fetchpriority="high" decoding="async">
+
+        <p class="hero__lead">Language is one of the most powerful ways we make sense of the world. We study how speaking different languages, living in different cultures and having different experiences shape what words mean, how we think and feel, and how we understand one another. We combine behavioural experiments with computational approaches to answer these questions from different angles. Welcome to the Curious Minds Lab!</p>
+      </div>
+    </div>
+
+
+    <!-- ==================================================================
+         THE SPINE
+
+         From here to the footer every section is the same shape, with no
+         exceptions:
+
+             ──────────────────────────────  1px rule = a new section
+             LABEL   │   content             1px rule = label margin ends
+
+         The vertical rule runs unbroken from Research to the footer. That
+         continuity is the page's structure — do not special-case a section
+         out of it.
+         ================================================================== -->
+
+    <section class="block" id="philosophy" aria-labelledby="philosophy-label">
+      <div class="block__label">
+        <div class="block__label-inner">          <h2 class="label" id="philosophy-label">Our philosophy</h2>
+        </div>
+      </div>
+      <div class="block__body">
+        <div class="philosophy">
+          <p>“Curiosity is my favourite word. Perhaps that explains why I ended up, almost by accident, becoming a researcher. Curiosity is also one of those qualities we like to think makes us distinctly human—although my cat would probably challenge that claim.</p>
+          <p>However you conceptualize curiosity—whether as a search algorithm optimised for survival, an evolved drive to reduce uncertainty, or simply a psychological trait—curiosity is at the heart of good research.</p>
+          <p>Curiosity means relentlessly asking questions and being willing to follow them into places where the answer is uncertain, uncomfortable, or not the one we hoped for. Sometimes the most interesting questions lead to answers we are not ready for. But that is precisely the point. We ask, we find out, and then we ask again.</p>
+          <p>Curious Minds Lab is a place to channel that curiosity—to ask questions that matter, challenge what we think we know, and explore the many things about language and the mind that we still do not understand.”</p>
+          <p class="label label--field philosophy__by">Adel Chaouch-Orozco, Principal Investigator</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="research" aria-labelledby="research-label">
+      <div class="block__label">
+        <div class="block__label-inner">          <h2 class="label" id="research-label">What we study</h2>
+        </div>
+      </div>
+      <div class="block__body">
+        <div class="research__intro">
+          <p class="cta__head">We want to understand how minds make meaning.</p>
+          <p class="cta__body">Our research asks how meaning is represented and used: how words and concepts are stored, how they are retrieved and processed in real time, and how both are shaped by experience, language and culture. We work across languages and populations, combining behavioural and computational methods.</p>
+        </div>
+        <ol class="themes" role="list">
+          <li class="theme">
+            <p class="theme__num">01</p>
+            <h3 class="theme__title">Language and multilingual minds</h3>
+            <p class="theme__body">How does knowing and using different languages change the mind? We examine how languages coexist and interact, how speakers select between them, and how multilingual experience develops over time.</p>
+          </li>
+          <li class="theme">
+            <p class="theme__num">02</p>
+            <h3 class="theme__title">Meaning and semantic structure</h3>
+            <p class="theme__body">How are words and concepts organised in the mind? We trace how meanings are represented, connected and retrieved, and how those structures change across languages, individuals and experiences.</p>
+          </li>
+          <li class="theme">
+            <p class="theme__num">03</p>
+            <h3 class="theme__title">Emotion, culture and cognition</h3>
+            <p class="theme__body">Language, thought and emotion continually shape one another. We investigate how people from different linguistic and cultural backgrounds understand emotions, organise concepts and make sense of their experiences.</p>
+          </li>
+          <li class="theme">
+            <p class="theme__num">04</p>
+            <h3 class="theme__title">Humans and AI</h3>
+            <p class="theme__body">Artificial intelligence gives us both a new object of study and a new way to investigate the mind. We compare human and artificial systems, and ask when AI can meaningfully support reasoning, learning and education.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="block" id="practice" aria-labelledby="practice-label">
+      <div class="block__label">
+        <div class="block__label-inner">          <h2 class="label" id="practice-label">How we work</h2>
+        </div>
+      </div>
+      <div class="block__body">
+        <div class="values__grid">
+          <div>
+            <h3 class="value__title">Staying curious</h3>
+            <p class="value__text">We want to stay curious and ask questions that matter. We are not attached to a particular method, and we do not choose questions because they are fashionable. What matters is whether a question can teach us something important and move the field forward.</p>
+          </div>
+          <div>
+            <h3 class="value__title">Challenging ideas</h3>
+            <p class="value__text">Ideas get better when they are challenged. We question assumptions, disagree openly and give each other detailed feedback. We can be demanding about the work while remaining generous and respectful towards the person behind it.</p>
+          </div>
+          <div>
+            <h3 class="value__title">Owning your research</h3>
+            <p class="value__text">Curious Minds Lab is a platform to grow into an independent researcher. You are encouraged to take ownership of your ideas and projects, trust and sharpen your own judgement, and gradually build a research identity that is genuinely yours.</p>
+          </div>
+          <div>
+            <h3 class="value__title">Growing together</h3>
+            <p class="value__text">We want the lab to be a place where people enjoy being together, support one another and genuinely care about how everyone is doing. We share ideas, celebrate each other’s progress and make time for one another. More than a group of people working on separate projects, we want to feel like a real family.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="people" aria-labelledby="people-label">
+      <div class="block__label">
+        <div class="block__label-inner">          <h2 class="label" id="people-label">People</h2>
+        </div>
+      </div>
+      <div class="block__body">
+        <div class="pi">
+          <picture>
+              <source type="image/avif" srcset="assets/images/people/adel-chaouch-orozco-380.avif 380w, assets/images/people/adel-chaouch-orozco-760.avif 760w" sizes="(max-width: 900px) 380px, 380px">
+              <source type="image/webp" srcset="assets/images/people/adel-chaouch-orozco-380.webp 380w, assets/images/people/adel-chaouch-orozco-760.webp 760w" sizes="(max-width: 900px) 380px, 380px">
+              <img class="frame frame--pi" src="assets/images/people/adel-chaouch-orozco-380.jpg"
+                   srcset="assets/images/people/adel-chaouch-orozco-380.jpg 380w, assets/images/people/adel-chaouch-orozco-760.jpg 760w" sizes="(max-width: 900px) 380px, 380px"
+                   width="380" height="521" alt="Adel Chaouch-Orozco" loading="lazy" decoding="async">
+            </picture>
+          <div>
+            <p class="label label--field pi__role">Principal Investigator</p>
+            <h3 class="pi__name">Adel Chaouch-Orozco</h3>
+            <p class="pi__bio">I am an Assistant Professor in the Department of Linguistics and Translation at City University of Hong Kong. My work uses language as a way into understanding cognition, examining how multilingual experience, culture and emotion shape this interaction. In the lab, I encourage people to pursue questions they genuinely care about, challenge assumptions and build research that they can make their own.</p>
+            <p class="pi__links">
+              <a class="label label--link rule-link" href="mailto:adel.chaouchorozco@cityu.edu.hk" data-t="Email">Email</a>
+              <a class="label label--link rule-link" href="https://scholar.google.com/citations?user=76VtD-kAAAAJ" data-t="Google Scholar" target="_blank" rel="noopener">Google Scholar</a>
+              <a class="label label--link rule-link" href="assets/cv/adel-chaouch-orozco-cv.pdf" data-t="CV" target="_blank" rel="noopener">CV</a>
+              <a class="label label--link rule-link" href="https://www.linkedin.com/in/adel-chaouch-orozco-a3b42b47/" data-t="LinkedIn" target="_blank" rel="noopener">LinkedIn</a>
+            </p>
+          </div>
+        </div>
+
+        <!-- Members. Still owed: Scholar links for Amanda, Ziyang and
+             Dongzheng; a CV for Amanda. -->
+        <ul class="members" role="list">
+          <li class="member">
+            <picture>
+              <source type="image/avif" srcset="assets/images/people/lavinia-salicchi-380.avif 380w, assets/images/people/lavinia-salicchi-760.avif 760w" sizes="(max-width: 600px) 380px, 320px">
+              <source type="image/webp" srcset="assets/images/people/lavinia-salicchi-380.webp 380w, assets/images/people/lavinia-salicchi-760.webp 760w" sizes="(max-width: 600px) 380px, 320px">
+              <img class="frame frame--member" src="assets/images/people/lavinia-salicchi-380.jpg"
+                   srcset="assets/images/people/lavinia-salicchi-380.jpg 380w, assets/images/people/lavinia-salicchi-760.jpg 760w" sizes="(max-width: 600px) 380px, 320px"
+                   width="380" height="431" alt="Lavinia Salicchi" loading="lazy" decoding="async">
+            </picture>
+            <h3 class="member__name">Lavinia Salicchi</h3>
+            <p class="label label--role member__role">Postdoctoral researcher</p>
+            <p class="member__note">Lavinia works on the cognitive processes underlying real-time sentence comprehension. Her research combines psycholinguistics and computational modelling, using eye-tracking, electrophysiological measures, and language models to investigate how readers process sentences as they unfold.</p>
+            <p class="member__links">
+              <a class="label label--link rule-link" href="https://scholar.google.com/citations?user=aV81N0EAAAAJ" data-t="Google Scholar" target="_blank" rel="noopener">Google Scholar</a>
+            </p>
+          </li>
+          <li class="member">
+            <picture>
+              <source type="image/avif" srcset="assets/images/people/amanda-380.avif 380w, assets/images/people/amanda-760.avif 760w" sizes="(max-width: 600px) 380px, 320px">
+              <source type="image/webp" srcset="assets/images/people/amanda-380.webp 380w, assets/images/people/amanda-760.webp 760w" sizes="(max-width: 600px) 380px, 320px">
+              <img class="frame frame--member" src="assets/images/people/amanda-380.jpg"
+                   srcset="assets/images/people/amanda-380.jpg 380w, assets/images/people/amanda-760.jpg 760w" sizes="(max-width: 600px) 380px, 320px"
+                   width="380" height="493" alt="Amanda Hiu Tung Chow" loading="lazy" decoding="async">
+            </picture>
+            <h3 class="member__name">Amanda Hiu Tung Chow</h3>
+            <p class="label label--role member__role">Postdoctoral researcher</p>
+            <p class="member__note">Amanda examines audio description and inclusive language, with a growing interest in cognitive and experimental approaches. Her research explores how language can convey visual information and support accessible communication.</p>
+          </li>
+          <li class="member">
+            <picture>
+              <source type="image/avif" srcset="assets/images/people/li-lu-380.avif 380w, assets/images/people/li-lu-760.avif 760w" sizes="(max-width: 600px) 380px, 320px">
+              <source type="image/webp" srcset="assets/images/people/li-lu-380.webp 380w, assets/images/people/li-lu-760.webp 760w" sizes="(max-width: 600px) 380px, 320px">
+              <img class="frame frame--member" src="assets/images/people/li-lu-380.jpg"
+                   srcset="assets/images/people/li-lu-380.jpg 380w, assets/images/people/li-lu-760.jpg 760w" sizes="(max-width: 600px) 380px, 320px"
+                   width="380" height="507" alt="Li Lu" loading="lazy" decoding="async">
+            </picture>
+            <h3 class="member__name">Li Lu</h3>
+            <p class="label label--role member__role">PhD candidate</p>
+            <p class="member__note">Li Lu asks how meaning is constructed, represented, and transformed across contexts, cultures, and time. Combining psycholinguistic experiments with computational approaches, Li Lu investigates emotion semantics and how artificial intelligence can inform our understanding of language and cognition.</p>
+            <p class="member__links">
+              <a class="label label--link rule-link" href="https://scholar.google.com/citations?user=14RIiZMAAAAJ" data-t="Google Scholar" target="_blank" rel="noopener">Google Scholar</a>
+              <a class="label label--link rule-link" href="assets/cv/li-lu-cv.pdf" data-t="CV" target="_blank" rel="noopener">CV</a>
+            </p>
+          </li>
+          <li class="member">
+            <picture>
+              <source type="image/avif" srcset="assets/images/people/yunlong-zhang-380.avif 380w, assets/images/people/yunlong-zhang-760.avif 760w" sizes="(max-width: 600px) 380px, 320px">
+              <source type="image/webp" srcset="assets/images/people/yunlong-zhang-380.webp 380w, assets/images/people/yunlong-zhang-760.webp 760w" sizes="(max-width: 600px) 380px, 320px">
+              <img class="frame frame--member" src="assets/images/people/yunlong-zhang-380.jpg"
+                   srcset="assets/images/people/yunlong-zhang-380.jpg 380w, assets/images/people/yunlong-zhang-760.jpg 760w" sizes="(max-width: 600px) 380px, 320px"
+                   width="380" height="475" alt="Yunlong Zhang" loading="lazy" decoding="async">
+            </picture>
+            <h3 class="member__name">Yunlong Zhang</h3>
+            <p class="label label--role member__role">PhD candidate</p>
+            <p class="member__note">Yunlong studies bilingualism, language control, and the relationship between language and cognition, including language acquisition in educational settings. He uses eye-tracking and statistical modelling to investigate how people process linguistic and non-linguistic information in experimental tasks.</p>
+            <p class="member__links">
+              <a class="label label--link rule-link" href="https://scholar.google.com/citations?user=B9NBy84AAAAJ" data-t="Google Scholar" target="_blank" rel="noopener">Google Scholar</a>
+              <a class="label label--link rule-link" href="assets/cv/yunlong-zhang-cv.pdf" data-t="CV" target="_blank" rel="noopener">CV</a>
+            </p>
+          </li>
+          <li class="member">
+            <picture>
+              <source type="image/avif" srcset="assets/images/people/ziyang-tian-380.avif 380w, assets/images/people/ziyang-tian-760.avif 760w" sizes="(max-width: 600px) 380px, 320px">
+              <source type="image/webp" srcset="assets/images/people/ziyang-tian-380.webp 380w, assets/images/people/ziyang-tian-760.webp 760w" sizes="(max-width: 600px) 380px, 320px">
+              <img class="frame frame--member" src="assets/images/people/ziyang-tian-380.jpg"
+                   srcset="assets/images/people/ziyang-tian-380.jpg 380w, assets/images/people/ziyang-tian-760.jpg 760w" sizes="(max-width: 600px) 380px, 320px"
+                   width="380" height="507" alt="Ziyang Tian" loading="lazy" decoding="async">
+            </picture>
+            <h3 class="member__name">Ziyang Tian</h3>
+            <p class="label label--role member__role">PhD candidate</p>
+            <p class="member__note">Ziyang investigates how readers construct meaning from unfamiliar words, particularly novel Chinese compounds. His research examines how character ambiguity, relationships between constituents, and linguistic context interact to shape the interpretation of new words.</p>
+          </li>
+          <li class="member">
+            <picture>
+              <source type="image/avif" srcset="assets/images/people/dongzheng-wu-380.avif 380w, assets/images/people/dongzheng-wu-760.avif 760w" sizes="(max-width: 600px) 380px, 320px">
+              <source type="image/webp" srcset="assets/images/people/dongzheng-wu-380.webp 380w, assets/images/people/dongzheng-wu-760.webp 760w" sizes="(max-width: 600px) 380px, 320px">
+              <img class="frame frame--member" src="assets/images/people/dongzheng-wu-380.jpg"
+                   srcset="assets/images/people/dongzheng-wu-380.jpg 380w, assets/images/people/dongzheng-wu-760.jpg 760w" sizes="(max-width: 600px) 380px, 320px"
+                   width="380" height="475" alt="Dongzheng Wu" loading="lazy" decoding="async">
+            </picture>
+            <h3 class="member__name">Dongzheng (Aris) Wu</h3>
+            <p class="label label--role member__role">Prospective PhD candidate</p>
+            <p class="member__note">Aris explores how meaning influences Chinese character and word processing at different levels, from strokes to radicals. Using eye-tracking, he also investigates how emotional arousal in text affects readers’ reliance on local and broader linguistic context.</p>
+            <p class="member__links">
+              <a class="label label--link rule-link" href="assets/cv/dongzheng-wu-cv.pdf" data-t="CV" target="_blank" rel="noopener">CV</a>
+            </p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" id="publications" aria-labelledby="publications-label">
+      <div class="block__label">
+        <div class="block__label-inner">          <h2 class="label" id="publications-label">Recent publications</h2>
+        </div>
+      </div>
+      <div class="block__body">
+        <ol class="pubs__list" role="list">
+          <li class="pub">
+            <p class="pub__year">2026</p>
+            <p class="pub__ref"><a class="pub__link" href="https://doi.org/10.3758/s13421-026-01936-9" target="_blank" rel="noopener">Liu, H., <strong class="pub__us">Chaouch-Orozco, A.</strong>, &amp; Sperlich, D. (2026). Differential adaptation of bilingual language control to cognitive load: Evidence from cued and voluntary switching. <em>Memory &amp; Cognition</em>, <em>54</em>(8), 3555–3576.</a></p>
+          </li>
+          <li class="pub">
+            <p class="pub__year">2026</p>
+            <p class="pub__ref"><a class="pub__link" href="https://doi.org/10.1037/xlm0001546" target="_blank" rel="noopener"><strong class="pub__us">Chaouch-Orozco, A.</strong>, &amp; Liu, H. (2026). Digits switch differently: Evidence of divergent cognitive control mechanisms in picture and digit language switching among ab initio learners. <em>Journal of Experimental Psychology: Learning, Memory, and Cognition</em>, <em>52</em>(8), 1510–1522.</a></p>
+          </li>
+          <li class="pub">
+            <p class="pub__year">2026</p>
+            <p class="pub__ref"><a class="pub__link" href="https://doi.org/10.1057/s41599-026-06623-3" target="_blank" rel="noopener"><strong class="pub__us">Chaouch-Orozco, A.</strong>, Li, X., &amp; Li, P. (2026). Cultural attitudes towards the future shape the semantic structure of emotion concepts. <em>Humanities and Social Sciences Communications</em>, <em>13</em>(1), Article 387.</a></p>
+          </li>
+          <li class="pub">
+            <p class="pub__year">2025</p>
+            <p class="pub__ref"><a class="pub__link" href="https://doi.org/10.1017/s1366728924000063" target="_blank" rel="noopener"><strong class="pub__us">Chaouch-Orozco, A.</strong>, &amp; Martín-Villena, F. (2025). Network science reveals the early signs of L1 lexical attrition: Introducing the Lexical Attrition Foundation (LeAF) framework. <em>Bilingualism: Language and Cognition</em>, <em>28</em>(1), 43–53.</a></p>
+          </li>
+          <li class="pub">
+            <p class="pub__year">2024</p>
+            <p class="pub__ref"><a class="pub__link" href="https://doi.org/10.1177/13670069221146641" target="_blank" rel="noopener"><strong class="pub__us">Chaouch-Orozco, A.</strong>, González Alonso, J., Duñabeitia, J. A., &amp; Rothman, J. (2024). Are translation equivalents really equivalent? Evidence from concreteness effects in translation priming. <em>International Journal of Bilingualism</em>, <em>28</em>(2), 149–162.</a></p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="block" id="news" aria-labelledby="news-label">
+      <div class="block__label">
+        <div class="block__label-inner">          <h2 class="label" id="news-label">News</h2>
+        </div>
+      </div>
+      <div class="block__body">
+        <ul class="news__list" role="list">
+          <li class="news__item">
+            <p class="news__date">Sep 2026</p>
+            <p class="news__head"><a class="news__link" href="https://www.escop.eu/news/news/escop-news/joint-escop-copm-meeting" target="_blank" rel="noopener">Li Lu presents our work on word embeddings and emotion semantics at the Joint ESCoP–CoPM Meeting in Hangzhou.</a></p>
+          </li>
+          <li class="news__item">
+            <p class="news__date">Sep 2026</p>
+            <p class="news__head"><a class="news__link" href="https://doi.org/10.3758/s13421-026-01936-9" target="_blank" rel="noopener">New research on bilingual language control and cognitive load is published in <em>Memory &amp; Cognition</em>.</a></p>
+          </li>
+          <li class="news__item">
+            <p class="news__date">Aug 2026</p>
+            <p class="news__head"><a class="news__link" href="https://doi.org/10.1037/xlm0001546" target="_blank" rel="noopener">Work on how pictures and digits drive language switching differently appears in <em>JEP: Learning, Memory, and Cognition</em>.</a></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" id="join" aria-labelledby="join-label">
+      <div class="block__label">
+        <div class="block__label-inner">          <h2 class="label" id="join-label">Join the lab</h2>
+        </div>
+      </div>
+      <div class="block__body">
+        <p class="cta__head">Bring us a question you cannot stop thinking about.</p>
+        <p class="cta__body">We welcome enquiries from prospective PhD students whose interests connect with the questions we study: multilingual minds, meaning and semantic structure, emotion and culture, or humans and AI. You do not need to arrive with the perfect method or a fully formed project. What matters more is curiosity, independence and a question you genuinely want to understand. Research assistant opportunities may also be available when there is a good fit with ongoing work in the lab.</p>
+        <a class="label label--link cta__link" href="mailto:adel.chaouchorozco@cityu.edu.hk?subject=Joining%20the%20lab" data-t="Join the lab">Join the lab</a>
+      </div>
+    </section>
+
+    <section class="block" id="participate" aria-labelledby="participate-label">
+      <div class="block__label">
+        <div class="block__label-inner">          <h2 class="label" id="participate-label">Take part in a study</h2>
+        </div>
+      </div>
+      <div class="block__body">
+        <p class="cta__head">Help us understand how minds differ.</p>
+        <p class="cta__body">Much of what we know begins with people willing to give us their time. Our studies explore language, thought and emotion across different backgrounds and experiences. Current studies vary in format, duration and eligibility.</p>
+        <a class="label label--link cta__link" href="mailto:adel.chaouchorozco@cityu.edu.hk?subject=Study%20participation" data-t="Take part">Take part</a>
+      </div>
+    </section>
+
+    <section class="block block--last" id="contact" aria-labelledby="contact-label">
+      <div class="block__label">
+        <div class="block__label-inner">          <h2 class="label" id="contact-label">Contact</h2>
+        </div>
+      </div>
+      <div class="block__body">
+        <a class="contact__email" href="mailto:adel.chaouchorozco@cityu.edu.hk" data-t="adel.chaouchorozco@cityu.edu.hk"><span>adel.chaouchorozco</span><span>@cityu.edu.hk</span></a>
+
+        <div class="contact__grid">
+          <div class="contact__block">
+            <p class="label label--field contact__label">Visit</p>
+            <p>LI-5456<br>Department of Linguistics and Translation<br>City University of Hong Kong<br>Kowloon Tong, Hong Kong</p>
+          </div>
+          <div class="contact__block">
+            <p class="label label--field contact__label">Elsewhere</p>
+            <p>
+              <a href="https://scholar.google.com/citations?user=76VtD-kAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+              <a href="https://orcid.org/0000-0003-0102-1754" target="_blank" rel="noopener">ORCID</a>
+              <a href="https://www.researchgate.net/profile/Adel-Chaouch-Orozco" target="_blank" rel="noopener">ResearchGate</a>
+              <a href="https://www.linkedin.com/in/adel-chaouch-orozco-a3b42b47/" target="_blank" rel="noopener">LinkedIn</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Curious Minds Lab&nbsp;· Exploring language &amp; cognition</p>
+    <p class="footer__end"><a class="footer__top rule-link" href="#top" data-t="Back to top">Back to top</a><span>© 2026 Adel Chaouch-Orozco</span></p>
+  </footer>
+
+</div>
+
+</body>
+</html>
